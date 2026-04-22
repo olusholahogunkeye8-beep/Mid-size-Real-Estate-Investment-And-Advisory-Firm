@@ -1,0 +1,7 @@
+/.idea/
+__pycache__/
+*.pyc
+streamlit.log
+streamlit.err
+data/raw/Real_Estate_Sales.xlsx
+data/processed/cleaned_real_estate_sales.csv
